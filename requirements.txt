@@ -10,7 +10,7 @@ psycopg2-binary==2.9.11
 python-dotenv==1.2.2
 redis==7.3.0
 sentry-sdk==2.54.0
-sqlparse==0.6.0
+sqlparse==0.6.1
 tzdata==2025.2
 urllib3==2.8.0
 whitenoise==6.6.0
